@@ -60,3 +60,5 @@ Node. The inspector is a convenience.
 - **Plugin CI.** Run `npm test && claude plugin validate . --strict` with Node 20. Expect a green selftest and strict validation. The Codex smoke test in [CI](.github/workflows/ci.yml) installs into a temporary Codex environment and verifies the installed version and every cached skill file. A passing smoke test lists `essayos@essayos` as installed and enabled.
 - **Plugin evals.** Use the credential-gated eval step in [CI](.github/workflows/ci.yml) when evaluating plugin behavior. A passing run meets the configured 0.8 threshold. Hosted runs with neither eval credential skip the step.
 - **Review threads.** Reply to each review thread with the fix commit, linked follow-up, or reason for rejection. Resolve the threads and batch fixes into one push. Check the PR conversation for zero unresolved threads and use `gh pr checks` to confirm CI results.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.

@@ -65,3 +65,5 @@ places. Review the diff, run `npm test`, and mention the new version in `CHANGEL
 ## Style
 
 Plain Markdown, no HTML. Terse and concrete over verbose. Match the tone of the surrounding files.
+
+Run `npm run pr:check` before opening a pull request. It checks the package and whitespace.
