@@ -56,7 +56,6 @@ Node. The inspector is a convenience.
 
 ## Before you open a PR
 
-- **Commit, branch, and PR metadata.** Use a Conventional Commit such as `docs(essayos): document merge checks` with a `Refs: AET-3675` footer. Check with `git log origin/main..HEAD --format=%B`. Use `<type>/AET-<n>-<slug>`, a title of `<type>(<scope>): <summary> (AET-<n>)`, and an exact standalone `Refs: AET-<n>` body line. Types are `feat`, `fix`, `chore`, `docs`, `spec`, and `test`. A passing example is `docs/AET-3675-document-merge-checks`, `docs(essayos): document merge checks (AET-3675)`, and `Refs: AET-3675`. Check locally with `git branch --show-current` and compare the proposed title and body to this example.
 - **Plugin CI.** Run `npm test && claude plugin validate . --strict` with Node 20. Expect a green selftest and strict validation. The Codex smoke test in [CI](.github/workflows/ci.yml) installs into a temporary Codex environment and verifies the installed version and every cached skill file. A passing smoke test lists `essayos@essayos` as installed and enabled.
 - **Plugin evals.** Use the credential-gated eval step in [CI](.github/workflows/ci.yml) when evaluating plugin behavior. A passing run meets the configured 0.8 threshold. Hosted runs with neither eval credential skip the step.
 - **Review threads.** Reply to each review thread with the fix commit, linked follow-up, or reason for rejection. Resolve the threads and batch fixes into one push. Check the PR conversation for zero unresolved threads and use `gh pr checks` to confirm CI results.
