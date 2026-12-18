@@ -8,7 +8,8 @@
   },
   "scripts": {
     "test": "node bin/essayos.mjs test",
-    "lint": "node bin/essayos.mjs lint"
+    "lint": "node bin/essayos.mjs lint",
+    "pr:check": "node bin/essayos.mjs lint && node bin/essayos.mjs test && git diff --check origin/main...HEAD && git diff --check && git diff --cached --check"
   },
   "author": {
     "name": "Dhruval Darji",
