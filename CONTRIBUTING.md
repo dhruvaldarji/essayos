@@ -66,4 +66,6 @@ places. Review the diff, run `npm test`, and mention the new version in `CHANGEL
 
 Plain Markdown, no HTML. Terse and concrete over verbose. Match the tone of the surrounding files.
 
-Run `npm run pr:check` before opening a pull request. It checks the package and whitespace.
+Run `npm run pr:check` before opening a pull request. It checks the package and whitespace. It works offline and never fetches.
+
+The whitespace check compares your branch with a base. The default base is `origin/main`. A stale local `origin/main` can blame you for changes that are already merged. Refresh it first with `git fetch origin main`. Or choose the base yourself with `npm run pr:check -- --base <ref>` or `PR_BASE=<ref> npm run pr:check`.

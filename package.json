@@ -7,9 +7,9 @@
     "essayos": "bin/essayos.mjs"
   },
   "scripts": {
-    "test": "node bin/essayos.mjs test",
+    "test": "node bin/essayos.mjs test && node --test tests/pr-check.test.mjs",
     "lint": "node bin/essayos.mjs lint",
-    "pr:check": "node bin/essayos.mjs lint && node bin/essayos.mjs test && git diff --check origin/main...HEAD && git diff --check && git diff --cached --check"
+    "pr:check": "node bin/pr-check.mjs"
   },
   "author": {
     "name": "Dhruval Darji",
